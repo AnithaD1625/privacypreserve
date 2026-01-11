@@ -1,0 +1,4 @@
+# Development requirements for reproducible experiments & CI
+pytest
+black
+flake8

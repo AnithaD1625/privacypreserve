@@ -1,0 +1,11 @@
+pandas
+matplotlib
+cryptography
+flask
+flask-cors
+flask-socketio
+networkx
+torch
+torch_geometric
+numpy
+scikit-learn
